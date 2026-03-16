@@ -1,0 +1,14 @@
+name: weather-delays-correlation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pandas=2.3.1
+  - requests=2.32.4
+  - beautifulsoup4
+variables:
+  CEDA_USERNAME: "<your_ceda_username>"
+  CEDA_PASSWORD: "<your_ceda_password>"
+  CEDA_ACCESS_TOKEN: "<optional_ceda_access_token>"
+  NR_USERNAME: "<your_network_rail_username>"
+  NR_PASSWORD: "<your_network_rail_password>"
